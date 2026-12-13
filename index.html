@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaif Iqbal | Software Developer</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px 8%;
+            border-bottom: 1px solid #334155;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        a:hover {
+            color: #38bdf8;
+        }
+
+        header {
+            padding: 100px 8%;
+            background: linear-gradient(135deg, #0f172a, #172554);
+        }
+
+        h1 {
+            font-size: clamp(40px, 7vw, 72px);
+            margin: 10px 0;
+            line-height: 1.2;
+            color: white;
+        }
+
+        h2 {
+            font-size: 30px;
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        h3 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .accent {
+            color: #38bdf8;
+        }
+
+        .intro {
+            max-width: 700px;
+            font-size: 18px;
+            color: #cbd5e1;
+        }
+
+        .button {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px 10px 0 0;
+        }
+
+        .button:hover {
+            background: white;
+            color: #0f172a;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 8%;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        .card a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 5px 12px;
+            margin: 4px;
+            border-radius: 5px;
+            background: #334155;
+            color: #e2e8f0;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <strong>KI.</strong>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <p class="accent">COMPUTER SCIENCE STUDENT & SOFTWARE DEVELOPER</p>
+
+    <h1>Hi, I'm Kaif Iqbal.</h1>
+
+    <p class="intro">
+        I am passionate about software engineering,
+        full-stack development, and building practical
+        applications that solve real-world problems.
+    </p>
+
+    <a class="button" href="#projects">View My Projects</a>
+
+    <a class="button" href="https://github.com/Kaif-IQbal">
+        GitHub
+    </a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am pursuing a Bachelor of Science in Computer
+        Science at Farmingdale State College, with an
+        expected graduation date of May 2027.
+    </p>
+
+    <p>
+        My interests include software engineering,
+        database management, web development, and
+        application development. I enjoy learning new
+        technologies and applying my knowledge through
+        academic projects and real-world freelance work.
+    </p>
+
+    <p>
+        I am currently developing my skills in Java,
+        full-stack development, networking, and
+        database systems.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>CSC311 Capstone — Video Chat</h3>
+            <p>
+                A team-developed real-time video chat
+                application using Java, JavaFX, Spring Boot,
+                and WebSockets. My primary responsibility
+                was implementing audio capture and playback.
+            </p>
+            <span class="tag">Java</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">WebSockets</span>
+            <p>
+                <a href="https://github.com/17Tek/CSC_311_Capstone">
+                    GitHub Repository (Private)
+                </a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Person Management System</h3>
+            <p>
+                A JavaFX desktop application for managing
+                personal records using an Apache Derby database.
+            </p>
+            <span class="tag">JavaFX</span>
+            <span class="tag">Database</span>
+            <p>
+                <a href="https://github.com/Kaif-IQbal/PersonManagementSystem">
+                    View Repository
+                </a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Movie Streaming Platform</h3>
+            <p>
+                An academic Java project focused on
+                developing a movie streaming platform.
+            </p>
+            <span class="tag">Java</span>
+            <p>
+                <a href="https://github.com/Kaif-IQbal/Movie_Streaming_Platform">
+                    View Repository
+                </a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Airport Priority Queue</h3>
+            <p>
+                A Java project exploring priority queues
+                and data structures in an airport-related
+                application.
+            </p>
+            <span class="tag">Java</span>
+            <span class="tag">Data Structures</span>
+            <p>
+                <a href="https://github.com/Kaif-IQbal/AirportPriorityQueueProject">
+                    View Repository
+                </a>
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <span class="tag">Java</span>
+    <span class="tag">JavaFX</span>
+    <span class="tag">JavaScript</span>
+    <span class="tag">TypeScript</span>
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+    <span class="tag">Next.js</span>
+    <span class="tag">React</span>
+    <span class="tag">SQL</span>
+    <span class="tag">MongoDB</span>
+    <span class="tag">Spring Boot</span>
+    <span class="tag">Git & GitHub</span>
+    <span class="tag">Data Structures</span>
+    <span class="tag">WebSockets</span>
+</section>
+
+<section id="services">
+    <h2>What I Can Do</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>
+                Building responsive websites using modern
+                frontend and full-stack technologies.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Software Development</h3>
+            <p>
+                Developing Java applications, graphical
+                interfaces, and software solutions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Database Development</h3>
+            <p>
+                Working with relational and NoSQL databases,
+                queries, and data management.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Freelance Experience</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Atlas Ascent</h3>
+            <p>
+                My digital services business focused on
+                website development and helping local
+                businesses establish their online presence.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Rixel Real Estate</h3>
+            <p>
+                Website development and digital presence
+                management for a real estate business
+                serving the New York metropolitan area.
+            </p>
+            <a href="https://rixelrealestate.com">
+                Visit Website
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Let's Connect</h2>
+
+    <p>
+        I am interested in software development opportunities,
+        internships, and professional collaborations.
+    </p>
+
+    <a class="button"
+       href="https://www.linkedin.com/in/kaif-iqbal-63903936a/">
+        LinkedIn
+    </a>
+
+    <a class="button"
+       href="https://github.com/Kaif-IQbal">
+        GitHub
+    </a>
+</section>
+
+<footer>
+    &copy; 2026 Kaif Iqbal. All rights reserved.
+</footer>
+
+</body>
+</html>
